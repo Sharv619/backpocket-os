@@ -1,0 +1,22 @@
+# BackPocket OS — Dependencies
+
+## Core
+streamlit>=1.30.0
+chromadb>=0.4.22
+sqlite3  # stdlib
+
+## AI & Embeddings
+ollama>=0.1.0
+chromadb[ollama]  # if using chroma's ollama integration
+
+## PDF Generation
+fpdf2>=2.7.0
+reportlab>=4.0.0
+
+## Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+## Optional (Dev)
+pytest>=7.0.0
+ruff>=0.1.0
